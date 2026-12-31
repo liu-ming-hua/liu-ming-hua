@@ -20,7 +20,7 @@ I study **uncertainty in language models** and **robot learning**. My work on LL
 - **[YanLing: Contact-Centric Humanoid Skill Learning from Language and Human Demonstrations](https://arxiv.org/abs/2612.41243)**<br>
   Technical report, 2026 · First author · [Project](https://forgeai-robotics.github.io/YanLing/)
 - **[Beyond Semantic Equivalence: Logical Graphs for Large Language Model Uncertainty Quantification](https://arxiv.org/abs/2607.16868)**<br>
-  Preprint, 2026 · Equal contribution · [Code](https://github.com/liu-ming-hua/lgu)
+  Preprint, 2026 · Co-first author · [Code](https://github.com/liu-ming-hua/lgu)
 
 ## 📦 Open source
 
