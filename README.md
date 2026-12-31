@@ -24,11 +24,11 @@ I study **uncertainty in language models** and **robot learning**. My work on LL
 
 ## 📦 Open source
 
-| Project | Contribution | Stars |
-| :--- | :--- | :---: |
-| [**YanLing**](https://github.com/ForgeAI-Robotics/YanLing) | [Technical report](https://arxiv.org/abs/2612.41243) · Retargeted human motion to Unitree G1 and evaluated hand and foot contact timing | ![Stars](https://img.shields.io/github/stars/ForgeAI-Robotics/YanLing?style=flat-square&color=5456AC) |
-| [**UCAS-Interim**](https://github.com/MingfuYAN/UCAS-Interim) | [Merged PR #2](https://github.com/MingfuYAN/UCAS-Interim/pull/2) · Updated the LaTeX cover page and added an optional report outline | ![Stars](https://img.shields.io/github/stars/MingfuYAN/UCAS-Interim?style=flat-square&color=5456AC) |
-| [**lark-agents-bridge**](https://github.com/vicupOS/lark-agents-bridge) | [Merged PR #1](https://github.com/vicupOS/lark-agents-bridge/pull/1) · Added LaTeX equation rendering to Lark replies | ![Stars](https://img.shields.io/github/stars/vicupOS/lark-agents-bridge?style=flat-square&color=5456AC) |
+| Project | Stars |
+| :--- | :---: |
+| [**YanLing**](https://github.com/ForgeAI-Robotics/YanLing) | ![Stars](https://img.shields.io/github/stars/ForgeAI-Robotics/YanLing?style=flat-square&color=5456AC) |
+| [**UCAS-Interim**](https://github.com/MingfuYAN/UCAS-Interim) | ![Stars](https://img.shields.io/github/stars/MingfuYAN/UCAS-Interim?style=flat-square&color=5456AC) |
+| [**lark-agents-bridge**](https://github.com/vicupOS/lark-agents-bridge) | ![Stars](https://img.shields.io/github/stars/vicupOS/lark-agents-bridge?style=flat-square&color=5456AC) |
 
 ## 🛠 Tools I use
 
