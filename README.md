@@ -26,8 +26,6 @@ I study **uncertainty in language models** and **robot learning**. My work on LL
 
 | Project | Contribution | Stars |
 | :--- | :--- | :---: |
-| [**video_to_data**](https://github.com/nvidia-isaac/video_to_data) | [Open PR #221](https://github.com/nvidia-isaac/video_to_data/pull/221) · Benchmark FlashSAC throughput across parallel environments | ![Stars](https://img.shields.io/github/stars/nvidia-isaac/video_to_data?style=flat-square&color=5456AC) |
-| [**HumanX**](https://github.com/wyhuai/HumanX) | [Open PR #2](https://github.com/wyhuai/HumanX/pull/2) · Experiment with multi-GPU PPO sampling for human–object interaction | ![Stars](https://img.shields.io/github/stars/wyhuai/HumanX?style=flat-square&color=5456AC) |
 | [**YanLing**](https://github.com/ForgeAI-Robotics/YanLing) | [Technical report](https://arxiv.org/abs/2612.41243) · Retargeted human motion to Unitree G1 and evaluated hand and foot contact timing | ![Stars](https://img.shields.io/github/stars/ForgeAI-Robotics/YanLing?style=flat-square&color=5456AC) |
 | [**UCAS-Interim**](https://github.com/MingfuYAN/UCAS-Interim) | [Merged PR #2](https://github.com/MingfuYAN/UCAS-Interim/pull/2) · Updated the LaTeX cover page and added an optional report outline | ![Stars](https://img.shields.io/github/stars/MingfuYAN/UCAS-Interim?style=flat-square&color=5456AC) |
 | [**lark-agents-bridge**](https://github.com/vicupOS/lark-agents-bridge) | [Merged PR #1](https://github.com/vicupOS/lark-agents-bridge/pull/1) · Added LaTeX equation rendering to Lark replies | ![Stars](https://img.shields.io/github/stars/vicupOS/lark-agents-bridge?style=flat-square&color=5456AC) |
